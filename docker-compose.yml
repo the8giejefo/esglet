@@ -1,0 +1,5 @@
+services:
+  eaglet:
+    build: .
+    ports:
+      - "8080:8080"
